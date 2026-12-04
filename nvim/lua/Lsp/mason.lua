@@ -26,7 +26,7 @@ mason_lspconfig.setup({
 		"jsonls",
 		"bashls",
 		"yamlls",
-		"pyright",
+		"ty",
 		"powershell_es",
 		"roslyn_ls",
 		"ruff",
@@ -56,7 +56,7 @@ vim.lsp.enable({
 	"jsonls",
 	"bashls",
 	"yamlls",
-	"pyright",
+	"ty",
 	"powershell_es",
 	"roslyn_ls",
 	"mesonlsp",
@@ -73,18 +73,6 @@ vim.lsp.config("*", {
 
 -- Change some settings for clangd.
 vim.lsp.config.clangd.on_attach = LspKeyBind
-
--- Change some settings for pyright.
-vim.lsp.config.pyright.settings = {
-	pyright = {
-		disableOrganizeImports = true,
-	},
-	python = {
-		analysis = {
-			ignore = { "*" },
-		},
-	},
-}
 
 -- Change some settings for roslyn_ls.
 vim.lsp.config.roslyn_ls = {
