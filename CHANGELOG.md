@@ -11,6 +11,7 @@
 
 ### [Changed]
 * Replace the plugin `chadtree` with `fyler.nvim` as the file browser.
+* Replace `pyright` with `ty` as the python language server.
 
 ### [Fixed]
 * Fix the bug about failing to use `ollama` for the plugin `codecompanion.nvim`.
