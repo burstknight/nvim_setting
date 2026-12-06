@@ -12,6 +12,9 @@
 ### [Changed]
 * Replace the plugin `chadtree` with `fyler.nvim` as the file browser.
 * Replace `pyright` with `ty` as the python language server.
+* Change some shortcuts for the plugin `fyler.nvim`:
+	* `<leader>v`: Open a file in vertical split.
+	* `<leader>s`: Open a file in horizontal split.
 
 ### [Fixed]
 * Fix the bug about failing to use `ollama` for the plugin `codecompanion.nvim`.
