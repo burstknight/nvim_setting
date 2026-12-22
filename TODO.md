@@ -19,3 +19,4 @@
 	* [vim-dadbod](https://github.com/tpope/vim-dadbod.git)
 	* [sqlit.nvim](https://github.com/Maxteabag/sqlit.nvim.git)
 * Maybe I need the plugin [trouble.nvim](https://github.com/folke/trouble.nvim.git) to improve coding experience.
+* Maybe I need the plugin [neovim-power-mode](https://github.com/axsaucedo/neovim-power-mode.git).
